@@ -1,0 +1,185 @@
+body {
+    margin: 0;
+    font-family: Roberto;
+    display: flex;
+    flex-direction: column;
+    }
+
+.container {
+    display: flex;
+    flex-direction: column;
+    background-color: #1f2937; 
+    padding-bottom: 48px;  
+    color: white; 
+    }
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 24px;
+    margin-left: 0;
+    align-items: flex-start;
+    }
+
+.content-1 {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    }
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 16px;
+    }
+
+.text-1 {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin-left: 0;
+    }
+
+button {
+    width: fit-content;
+    padding: 5px 16px;
+    background-color: #3882F6;
+    border-radius: 8px;
+    color: white;    
+    }
+
+a {
+    text-decoration: none;
+    color: white;
+    }
+
+.hero-img {
+    width: 400px;
+    height: 150px;
+    }
+
+ h1 {
+    margin-bottom: 0;
+    color: #f9faf8;
+    font-size: 48px;
+    }
+
+ p {
+    margin-top: 0;
+    color: #e5e7eb;
+    font-size: 18px;
+    }
+
+
+h2 {
+    text-align: center;
+}
+
+/*---------------second section----------------*/
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    text-align: center;
+    padding-bottom: 48px;
+    
+}
+
+.card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    align-items: center;
+}
+.card p {
+    color: black;
+    font-size: 16px;
+   
+}
+
+.card img {
+ display: block;   
+ height: 150px;
+ width: 150px;
+ border: 8px solid #3882F6;
+ border-radius: 16px;
+}
+
+/*---------------Third Section-------------------*/
+
+.quote {
+    color: black;
+    display: flex;
+    width: 400px;
+    
+}
+
+.signiture {
+    color: black;
+    font-weight: bolder;
+    display: flex;
+    width: 400px;
+    justify-content: flex-end;
+}
+
+.quote-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e5e7eb;
+    padding-top: 48px;
+    padding-bottom: 48px;
+}   
+
+/*--------Fourth Section-------*/
+
+.action-section {
+    background-color: #3882F6;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    width: 500px;
+    margin: 48px auto;
+    padding: 8px 48px;
+    border-radius: 8px;
+}
+
+.text-2 {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin-left: 0;
+    }
+
+.statement {
+    margin-bottom: 0;
+    padding-top: 16px;
+    font-weight: bolder;
+}    
+
+.sign-up-2 {
+    border: 2px solid white;
+    
+}
+
+.subtext {
+    padding-bottom: 16px;
+    margin-bottom: 0;
+    
+}   
+
+/*--------------Fifth Section----------------*/
+
+.copyright {
+    display: flex;
+    background-color: #1f2937;
+    padding: 8px;
+    align-items: center;
+    justify-content: center;
+} 
+
+.copyright p {
+    margin: 0;
+}
