@@ -1,72 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Document</title>
+ <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-    <div class="content">
+ <body>
 
-        <div class="top-row">
-            <div class="Heading">
-                <h1>Rayne</h1>
-            </div>
-            <div class="top-nav">
-                <a href="/pages/about.html">About</a>
+  <div class="container"> 
+   <div class="header">
+    <div class="logo-container">   
+     <h3>Header Logo</h3>
+    </div>  
+     <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Cat" target="_blank" rel="noopener noreferrer">Cats</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Dog" target="_blank" rel="noopener noreferrer">Dogs</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Horse" target="_blank" rel="noopener noreferrer">Horses</a></li>
+     </ul>
+   </div> 
 
-              <div class="dropdown">
-                 <a href="#">Projects</a>
+   <div class="content-1">
+    <div class="text-1">
+     <h1>My Portfolio</h1>
+     <p>This is a CSS exercise project focused on practicing layout, flexbox, and responsive design.</p>
+     <button class="sign-up-1">Sign Up</button>
+   </div>
+     <img class="hero-img" src="cat-dog-horse.png" alt="This is an image of a cat, a dog and a horse">
+   </div>
+  </div> 
 
-                 <div class="dropdown-content">
-                    <a href="https://rayneleroux2-hub.github.io/project-landing-page/" target="_blank">Landing Page</a>
-                    <a href="https://rayneleroux2-hub.github.io/step-work-helper/" target="_blank">Step Work helper</a>
-                    <a href="https://rayneleroux2-hub.github.io/restaurant-page/" target="_blank">Restaurant Page</a>
-                    <a href="https://rayneleroux2-hub.github.io/sign-up-form/" target="_blank">Sign Up form</a>
-                    <a href="https://rayneleroux2-hub.github.io/Tic-Tac-Toe/" target="_blank">Tic Tac Toe</a>
-                    <a href="https://rayneleroux2-hub.github.io/Library/" target="_blank">Library</a>
-                    <a href="https://rayneleroux2-hub.github.io/admin-dashboard/" target="_blank">Dashboard</a>
-                 </div>
-              </div>      
-               
-                <a href="/pages/contact.html">Contact Me</a>
-            </div>
-        </div>
+<!--Second Section-->
 
-        <div id="hero">
-            <h2>Front-End Developer</h2>
+  <h2>Some Random Information</h2>
+<div class="cards"> 
+  <div class="card"> 
+    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131" alt="Cat sitting on a couch"> 
+    <p>This is some subtext underneath an illistration or image.</p> 
+  </div>  
+  <div class="card"> 
+    <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8" alt="Pug giving you a dirty look"> 
+    <p>This is some subtext underneath an illistration or image.</p> 
+  </div>  
+  <div class="card"> 
+    <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a" alt="Cute piglet"> 
+    <p>This is some subtext underneath an illistration or image.</p> 
+  </div>  
+  <div class="card"> 
+    <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" alt="Mountains"> 
+    <p>This is some subtext underneath an illistration or image.</p> 
+  </div>      
+</div> 
 
-            <p>Hi, I'm Rayne. I build user-friendly websites and web applications using JavaScript, HTML and CSS.</p>
+<!-- Third Section-->
+<div class="quote-section">
+ <p class="quote">This is an inspiring quote or a testimonial from a customer. Maybe its just filling space or maybe people will actually read it. Who knows? All I know is that it looks nice.</p>
+ <p class="signiture">-Thor, God of Thunder</p>
+</div>
 
-            <p>I'm continuously improving my skills and working toward a career as an independent web developer.</p>
-        </div>
+<!--Fourth Section-->
 
-    </div>
+<div class="action-section">
+  <div class="text-2">
+   <p class="statement">Call to action. It's time!</p>
+   <p class="subtext">Sign up for our product by clicking that button right over there.</p>
+  </div> 
+   <button class="sign-up-2">Sign Up</button>
+</div>
 
-    <section class="projects">
-        <h2>Featured Projects</h2>
 
-        <div class="project-grid">
-            <a href="https://rayneleroux2-hub.github.io/step-work-helper/" class="card">
-                <h3>Step Work Helper</h3>
-                <p>User-friendly recovery companion for completing and managing step work.</p>
-            </a>
+<!-- Fifth Section-->
+ <div class="copyright">
+  <p>Copyright © The Odin Project 2021</p>
+ </div>
 
-            <a href="https://rayneleroux2-hub.github.io/restaurant-page/" class="card">
-                <h3>Restaurant Page</h3>
-                <p>Dynamic multi-tab restaurant interface using JavaScript.</p>
-            </a>
-        </div>
-    </section>
-
-        <footer>
-            <p>© <span id="year"></span> Rayne Le Roux</p>
-        </footer>
-
-    
-    
-    <script src="script.js"></script>
-</body>
+ </body>
 </html>
